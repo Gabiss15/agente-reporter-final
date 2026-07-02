@@ -2,7 +2,7 @@ import json
 
 def def_reporter_agent():
     def reporter_agent(state):
-        print("\n>>> Geração do relatório técnico")
+        print("\n Geração do relatório técnico")
         
         ultima_mensagem = state["messages"][-1]
         dados_estruturados = {}
@@ -42,7 +42,6 @@ def def_reporter_agent():
         for item in comportamentos:
             report += f"- {item}\n"
 
-        # Gravando o arquivo na sua pasta
         try:
             with open("relatorio.md", "w", encoding="utf-8") as file:
                 file.write(report)
